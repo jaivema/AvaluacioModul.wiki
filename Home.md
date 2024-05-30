@@ -1,7 +1,5 @@
 Welcome to the AvaluacioModul wiki!
-
 ***
-
 # Git
 # Java
 # LinuxMint
@@ -9,3 +7,6 @@ Welcome to the AvaluacioModul wiki!
 # React
 # Spring
 # JS
+***
+# Labs
+***
