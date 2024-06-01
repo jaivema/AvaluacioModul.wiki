@@ -1,5 +1,4 @@
 # [CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
-***
 
 # Git
 + [Basics](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-basicos.md)
