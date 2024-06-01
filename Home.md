@@ -8,6 +8,7 @@
 + [usos](https://github.com/jaivema/AvaluacioModul/blob/master/Git/casos-de-uso.md)
 + [Forkear y clonar](https://github.com/jaivema/AvaluacioModul/blob/master/Git/fork-clon.md)
 + [Crear repo remoto](https://github.com/jaivema/AvaluacioModul/blob/master/Git/remote-control.md)
+---
 
 # Java
 + [Programación Java](https://github.com/jaivema/AvaluacioModul/blob/master/Java/Programacion%20Java.md)
@@ -17,20 +18,24 @@
 + [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
 + ## Java Labs
 + [HealtyFoodBack](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJa04-1_healthyFoodBack)
+---
 
 # LinuxMint
 + [LinuxMint](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/LinuxMint.md)
 + [Comandos de entrada](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/comandos-terminal.md)
 + [Find](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-find.md)
 + [Locate](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-locate.md)
+---
 
 # Mardown
 + [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
+---
 
 # JS
 + ## Js Labs
 + [Lista de tareas](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_lista-de-tareas)
 + [Chat Backend](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_cifochat-backend)
+---
 
 # React
 + [Qué es React](https://github.com/jaivema/AvaluacioModul/blob/master/React/que-es-reactjs.md)
@@ -55,6 +60,7 @@
 + ### Traffic lights
 + [Front Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-2_traffic-lights-interface)
 + [Data Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-1_traffic-lights-data-inteface)
+---
 
 # Spring
 + ## Spring Boot
@@ -72,21 +78,26 @@
 + [Qué es Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-framework.md)
 + [El MVC en Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-mvc.md)
 + [Los Serlets](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-serlets.md)
+---
 
 # Directorio Laboratorios
 + [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
 + [Chat Demo](https://github.com/jaivema/chatDemo)
 + [Fork de Simulations](https://github.com/jaivema/simulations)
+---
 
 # Proyectos
 + [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
 + [RandomMe](https://github.com/jaivema/random-me)
+---
 
 # Miscelaneas
 + [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
+---
 
 ## VSC
 + [Shortcuts](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-keyboard-shortcuts-linux.pdf)
 + [Snnipets](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-snippets.md)
+---
