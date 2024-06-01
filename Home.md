@@ -13,6 +13,8 @@ Welcome to the AvaluacioModul wiki!
 + ## Mooc Helsinki
 + [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)
 + [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
++ ## Labs
++ [HealtyFoodBack](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJa04-1_healthyFoodBack)
 
 # LinuxMint
 + [LinuxMint](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/LinuxMint.md)
@@ -39,6 +41,13 @@ Welcome to the AvaluacioModul wiki!
 + [Reducer](https://github.com/jaivema/AvaluacioModul/blob/master/React/ejemplos-reducer.md)
 + [Local y session storage](https://github.com/jaivema/AvaluacioModul/blob/master/React/local-storage-react.md)
 + [Mostar u ocultar](https://github.com/jaivema/AvaluacioModul/blob/master/React/mostrar-ocultar-con-usestate.md)
++ ## Labs
++ [Tres en raya](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe00_tres-en-raya)
++ [ApiRest con axios](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe01-1_APIRestAxios)
++ [HealtyFoodWeb](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe06-1_healthyfoodwebapp)
++ ### Traffic lights
++ [Front Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-2_traffic-lights-interface)
++ [Data Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-1_traffic-lights-data-inteface)
 
 # Spring
 + ## Spring Boot
@@ -47,16 +56,20 @@ Welcome to the AvaluacioModul wiki!
 + [Iniciando el server](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/instalacion-myFirstDemo.md)
 + [OneToMany](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/ejemplo-onetomany.md)
 + [Tymeleaf](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/thymeleaf%3Ath.md)
++ ### Labs
++ [Iniciar demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb00_springBootDemo)
++ [Traffic trials simulations demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb04_traffic-trial)
++ [Monitor Book](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb_monitorBook)
 
 + ## Spring Framework
 + [Qué es Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-framework.md)
 + [El MVC en Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-mvc.md)
 + [Los Serlets](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-serlets.md)
 
-# Labs
+# Directorio Laboratorios
 + [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
 + [Chat Demo](https://github.com/jaivema/chatDemo)
-+ [simulations](https://github.com/jaivema/simulations)
++ [Fork de Simulations](https://github.com/jaivema/simulations)
 
 # Proyectos
 + [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
@@ -66,6 +79,7 @@ Welcome to the AvaluacioModul wiki!
 + [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
+
 ## VSC
 + [Shortcuts](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-keyboard-shortcuts-linux.pdf)
 + [Snnipets](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-snippets.md)
