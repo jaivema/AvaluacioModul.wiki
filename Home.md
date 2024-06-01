@@ -1,4 +1,4 @@
-Welcome to the AvaluacioModul wiki!
+# Welcome to the AvaluacioModul wiki!
 ***
 [CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
 ---
