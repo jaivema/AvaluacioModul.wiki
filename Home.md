@@ -8,7 +8,7 @@ Welcome to the AvaluacioModul wiki!
 # React
 # Spring
 # Labs
-+ [labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
++ [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
 + [Chat Demo](https://github.com/jaivema/chatDemo)<br>
 + [simulations](https://github.com/jaivema/simulations)<br>
 # Proyectos
