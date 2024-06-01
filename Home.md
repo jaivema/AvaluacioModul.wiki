@@ -8,7 +8,11 @@ Welcome to the AvaluacioModul wiki!
 + [Crear repo remoto](https://github.com/jaivema/AvaluacioModul/blob/master/Git/remote-control.md)
 
 # Java
-+ [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)<br>
++ [Programación Java](https://github.com/jaivema/AvaluacioModul/blob/master/Java/Programacion%20Java.md)
++ [JavaSE](https://github.com/jaivema/AvaluacioModul/blob/master/Java/javase-maven.md)
+## Mooc Helsinki
++ [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)
++ [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
 
 # LinuxMint
 + [LinuxMint](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/LinuxMint.md)
