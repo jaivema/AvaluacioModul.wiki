@@ -45,7 +45,9 @@ Welcome to the AvaluacioModul wiki!
 + [Tymeleaf](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/thymeleaf%3Ath.md)
 
 ## Spring Framework
-
++ [Qué es Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-framework.md)
++ [El MVC en Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-mvc.md)
++ [Los Serlets](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-serlets.md)
 
 # Labs
 + [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
@@ -55,3 +57,8 @@ Welcome to the AvaluacioModul wiki!
 # Proyectos
 + [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
 + [RandomMe](https://github.com/jaivema/random-me)
+
+# Miscelaneas
++ [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
++ [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
++ [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
