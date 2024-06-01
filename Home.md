@@ -37,12 +37,21 @@ Welcome to the AvaluacioModul wiki!
 + [Mostar u ocultar](https://github.com/jaivema/AvaluacioModul/blob/master/React/mostrar-ocultar-con-usestate.md)
 
 # Spring
+## Spring Boot
++ [Fundamentos](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/fundamentos-basicos.md)
++ [Anotaciones](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/anotaciones.md)
++ [Iniciando el server](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/instalacion-myFirstDemo.md)
++ [OneToMany](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/ejemplo-onetomany.md)
++ [Tymeleaf](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/thymeleaf%3Ath.md)
+
+## Spring Framework
+
 
 # Labs
-+ [labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
-+ [Chat Demo](https://github.com/jaivema/chatDemo)<br>
-+ [simulations](https://github.com/jaivema/simulations)<br>
++ [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
++ [Chat Demo](https://github.com/jaivema/chatDemo)
++ [simulations](https://github.com/jaivema/simulations)
 
 # Proyectos
-+ [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)<br>
-+ [RandomMe](https://github.com/jaivema/random-me)<br>
++ [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
++ [RandomMe](https://github.com/jaivema/random-me)
