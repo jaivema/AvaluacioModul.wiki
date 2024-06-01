@@ -93,7 +93,6 @@
 + [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
----
 
 ## VSC
 + [Shortcuts](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-keyboard-shortcuts-linux.pdf)
