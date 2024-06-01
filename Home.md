@@ -1,7 +1,6 @@
-# Welcome to the AvaluacioModul wiki!
+# [CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
 ***
-[CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
----
+
 # Git
 + [Basics](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-basicos.md)
 + [Definiciones](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-definiciones.md)
