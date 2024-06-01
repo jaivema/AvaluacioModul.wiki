@@ -1,10 +1,8 @@
 # Git
-+ [basicos](git-basicos.md)
-* [definiciones](git-definiciones.md)
----
 <details>
-<summary><a href="https://Example.com">Hi</a></summary>
-
-hi
+<summary><h1>Git</h1></summary>
+<a href="https://github.com/jaivema/AvaluacioModul/blob/master/GIT/git-basicos.md">basicos</a>
 
 </details>
+* [definiciones](git-definiciones.md)
+---
