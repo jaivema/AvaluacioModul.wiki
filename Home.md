@@ -13,7 +13,7 @@ Welcome to the AvaluacioModul wiki!
 + ## Mooc Helsinki
 + [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)
 + [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
-+ ## Labs
++ ## Java Labs
 + [HealtyFoodBack](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJa04-1_healthyFoodBack)
 
 # LinuxMint
@@ -24,6 +24,11 @@ Welcome to the AvaluacioModul wiki!
 
 # Mardown
 + [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
+
+# JS
++ ## Js Labs
++ [Lista de tareas](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_lista-de-tareas)
++ [Chat Backend](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_cifochat-backend)
 
 # React
 + [Qué es React](https://github.com/jaivema/AvaluacioModul/blob/master/React/que-es-reactjs.md)
@@ -41,7 +46,7 @@ Welcome to the AvaluacioModul wiki!
 + [Reducer](https://github.com/jaivema/AvaluacioModul/blob/master/React/ejemplos-reducer.md)
 + [Local y session storage](https://github.com/jaivema/AvaluacioModul/blob/master/React/local-storage-react.md)
 + [Mostar u ocultar](https://github.com/jaivema/AvaluacioModul/blob/master/React/mostrar-ocultar-con-usestate.md)
-+ ## Labs
++ ## React Labs
 + [Tres en raya](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe00_tres-en-raya)
 + [ApiRest con axios](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe01-1_APIRestAxios)
 + [HealtyFoodWeb](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe06-1_healthyfoodwebapp)
@@ -56,7 +61,7 @@ Welcome to the AvaluacioModul wiki!
 + [Iniciando el server](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/instalacion-myFirstDemo.md)
 + [OneToMany](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/ejemplo-onetomany.md)
 + [Tymeleaf](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/thymeleaf%3Ath.md)
-+ ### Labs
++ ### Spring Boot Labs
 + [Iniciar demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb00_springBootDemo)
 + [Traffic trials simulations demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb04_traffic-trial)
 + [Monitor Book](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb_monitorBook)
