@@ -1,6 +1,7 @@
 Welcome to the AvaluacioModul wiki!
-***
-# Git 
+
+# Git
+## [definiones referencias](https://github.com/jaivema/AvaluacioModul/blob/master/GIT/git-definiciones.md)
 # Java
 # LinuxMint
 # Mardown
@@ -8,6 +9,5 @@ Welcome to the AvaluacioModul wiki!
 # React
 # Spring
 # JS
-***
 # Labs
 ***
