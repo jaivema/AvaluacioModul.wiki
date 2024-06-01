@@ -1,9 +1,10 @@
 Welcome to the AvaluacioModul wiki!
 ***
-# [Git](https://github.com/user-attachments/files/15520759/indice.md) 
+# Git 
 # Java
 # LinuxMint
 # Mardown
+## [Guia básica](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
 # React
 # Spring
 # JS
