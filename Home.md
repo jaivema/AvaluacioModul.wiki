@@ -3,7 +3,6 @@ Welcome to the AvaluacioModul wiki!
 # Git
 # Java
 + [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)<br>
-+ [demio](https://github.com/jaivema/myClubDemo)
 # LinuxMint
 # Mardown
 # React
