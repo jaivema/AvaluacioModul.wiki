@@ -7,7 +7,6 @@ Welcome to the AvaluacioModul wiki!
 # Mardown
 # React
 # Spring
-# JS
 # Labs
 + [Chat Demo](https://github.com/jaivema/chatDemo)<br>
 + [simulations](https://github.com/jaivema/simulations)<br>
