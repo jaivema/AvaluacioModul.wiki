@@ -1,1 +1,1 @@
-[CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/blob/master/README.md)
+[CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
