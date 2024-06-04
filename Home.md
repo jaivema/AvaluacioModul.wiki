@@ -3,7 +3,7 @@
 # Git
 + [Basics](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-basicos.md)
 + [Definiciones](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-definiciones.md)
-+ [usos](https://github.com/jaivema/AvaluacioModul/blob/master/Git/casos-de-uso.md)
++ [Usos](https://github.com/jaivema/AvaluacioModul/blob/master/Git/casos-de-uso.md)
 + [Forkear y clonar](https://github.com/jaivema/AvaluacioModul/blob/master/Git/fork-clon.md)
 + [Crear repo remoto](https://github.com/jaivema/AvaluacioModul/blob/master/Git/remote-control.md)
 ---
