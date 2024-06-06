@@ -1,6 +1,6 @@
 # [CiFO La Violeta](https://github.com/jaivema/AvaluacioModul/tree/master?tab=readme-ov-file#readme)
 
-# Git
+# ![2993773_git_social media_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/4634f23e-aaea-4bdb-939e-544c06350ce1) Git
 + [Basics](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-basicos.md)
 + [Definiciones](https://github.com/jaivema/AvaluacioModul/blob/master/Git/git-definiciones.md)
 + [Usos](https://github.com/jaivema/AvaluacioModul/blob/master/Git/casos-de-uso.md)
@@ -8,34 +8,7 @@
 + [Crear repo remoto](https://github.com/jaivema/AvaluacioModul/blob/master/Git/remote-control.md)
 ---
 
-# Java
-+ [Programación Java](https://github.com/jaivema/AvaluacioModul/blob/master/Java/Programacion%20Java.md)
-+ [JavaSE](https://github.com/jaivema/AvaluacioModul/blob/master/Java/javase-maven.md)
-+ ## Mooc Helsinki
-+ [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)
-+ [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
-+ ## Java Labs
-+ [HealtyFoodBack](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJa04-1_healthyFoodBack)
----
-
-# LinuxMint
-+ [LinuxMint](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/LinuxMint.md)
-+ [Comandos de entrada](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/comandos-terminal.md)
-+ [Find](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-find.md)
-+ [Locate](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-locate.md)
----
-
-# Mardown
-+ [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
----
-
-# JS
-+ ## Js Labs
-+ [Lista de tareas](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_lista-de-tareas)
-+ [Chat Backend](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_cifochat-backend)
----
-
-# React
+# ![1174949_js_react js_logo_react_react native_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/e2f5df2e-de29-4cf2-a481-2c2a551fe69a) React
 + [Qué es React](https://github.com/jaivema/AvaluacioModul/blob/master/React/que-es-reactjs.md)
 + [Instalacion](https://github.com/jaivema/AvaluacioModul/blob/master/React/instalacion.md)
 + [Crear el proyecto de cero](https://github.com/jaivema/AvaluacioModul/blob/master/React/crear-un-proyecto-reactjs-desde-cero.md)
@@ -61,8 +34,14 @@
 + [Data Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-1_traffic-lights-data-inteface)
 ---
 
+# ![4373213_js_logo_logos_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/50d8aa75-35fd-4ba2-a0f0-2510b26f1af3) JS
++ ## Js Labs
++ [Lista de tareas](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_lista-de-tareas)
++ [Chat Backend](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJs_cifochat-backend)
+---
+
 # Spring
-+ ## Spring Boot
++ ##  Spring Boot
 + [Fundamentos](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/fundamentos-basicos.md)
 + [Anotaciones](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/anotaciones.md)
 + [Iniciando el server](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringBoot/instalacion-myFirstDemo.md)
@@ -77,6 +56,23 @@
 + [Qué es Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-framework.md)
 + [El MVC en Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-mvc.md)
 + [Los Serlets](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-serlets.md)
+---
+
+# ![4373217_java_logo_logos_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/bc3e86a0-a26e-4ca0-a37a-0ddf38e6ede2) Java
++ [Programación Java](https://github.com/jaivema/AvaluacioModul/blob/master/Java/Programacion%20Java.md)
++ [JavaSE](https://github.com/jaivema/AvaluacioModul/blob/master/Java/javase-maven.md)
++ ## Mooc Helsinki
++ [mooc Helsinki](https://github.com/jaivema/mooc-java-programming-i)
++ [mooc progress](https://github.com/jaivema/AvaluacioModul/blob/master/Java/mooc%20java1%20progress/Index%20java%20exercises.md)
++ ## Java Labs
++ [HealtyFoodBack](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabJa04-1_healthyFoodBack)
+---
+
+# ![386475_linux_mint_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/89db282c-d854-4009-83b5-607fc5d6f1f8) LinuxMint
++ [LinuxMint](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/LinuxMint.md)
++ [Comandos de entrada](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/comandos-terminal.md)
++ [Find](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-find.md)
++ [Locate](https://github.com/jaivema/AvaluacioModul/blob/master/LinuxMint/herramienta-locate.md)
 ---
 
 # Directorio Laboratorios
@@ -95,7 +91,10 @@
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
 
-+ ## VSC
+## ![4518935_markdown_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/624044fe-2084-4e42-b339-b07d2379a2c3) Mardown
++ [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
+
+## ![9805163_logo_microsoft_vs code_visual studio code_code_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/4c9c4a96-56ff-4921-92c8-19e3544ea9be) VSC
 + [Shortcuts](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-keyboard-shortcuts-linux.pdf)
 + [Snnipets](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-snippets.md)
 ---
