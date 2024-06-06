@@ -52,6 +52,7 @@
 + [Local y session storage](https://github.com/jaivema/AvaluacioModul/blob/master/React/local-storage-react.md)
 + [Mostar u ocultar](https://github.com/jaivema/AvaluacioModul/blob/master/React/mostrar-ocultar-con-usestate.md)
 + ## React Labs
++ [Auth login & forgot password with Cognito](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/authReactCognitoJS)
 + [Tres en raya](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe00_tres-en-raya)
 + [ApiRest con axios](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe01-1_APIRestAxios)
 + [HealtyFoodWeb](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe06-1_healthyfoodwebapp)
