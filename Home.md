@@ -91,6 +91,7 @@
 + [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
++ [Listado de hosting](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/listado-hosting-deploy.md)
 
 + ## ![4518935_markdown_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/624044fe-2084-4e42-b339-b07d2379a2c3) Mardown
   + [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
