@@ -92,7 +92,7 @@
   + [Snnipets](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-snippets.md)
 ---
 
-# ![9989355_progress_marketing_business_interface_design_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/e129f225-1469-4c48-ad0b-fbd6b7b9a2c4) Proyectos
+# ![progress_white](https://github.com/jaivema/AvaluacioModul/assets/154386849/beb83357-79d7-44fe-91d3-afcdda024060) Proyectos
 ![openweather_logo_48x48](https://github.com/jaivema/AvaluacioModul/assets/154386849/c7dc38bd-01bb-42d9-a0eb-20fe70ec0992) [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
 <br>
 ![randomuser_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/224d9f63-f42e-423d-87a4-646be76e3a2e) [RandomMe](https://github.com/jaivema/random-me)
