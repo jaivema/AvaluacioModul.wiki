@@ -51,7 +51,6 @@
     + [Iniciar demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb00_springBootDemo)
     + [Traffic trials simulations demo](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb04_traffic-trial)
     + [Monitor Book](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabSb_monitorBook)
-
 + ## Spring Framework
   + [Qué es Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-framework.md)
   + [El MVC en Spring](https://github.com/jaivema/AvaluacioModul/blob/master/Spring/SpringFramework/spring-mvc.md)
@@ -81,22 +80,19 @@
 + [Fork de Simulations](https://github.com/jaivema/simulations)
 ---
 
-# Proyectos
-![openweather_logo_48x48](https://github.com/jaivema/AvaluacioModul/assets/154386849/c7dc38bd-01bb-42d9-a0eb-20fe70ec0992) [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
-<br>
-![randomuser_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/224d9f63-f42e-423d-87a4-646be76e3a2e) [RandomMe](https://github.com/jaivema/random-me)
----
-
 # Miscelaneas
 + [Campos de una cookie](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/campos-cookie.md)
 + [s3](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/cargar-archivos-a-dep%C3%B3sito-s3-React.md)
 + [Obejos Json](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/objetos-json.md)
 + [Listado de hosting](https://github.com/jaivema/AvaluacioModul/blob/master/Misc/listado-hosting-deploy.md)
-
 + ## ![4518935_markdown_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/624044fe-2084-4e42-b339-b07d2379a2c3) Mardown
   + [Guia](https://github.com/jaivema/AvaluacioModul/blob/master/Markdown/GuiaBasica.md)
-
 + ## ![9805163_logo_microsoft_vs code_visual studio code_code_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/4c9c4a96-56ff-4921-92c8-19e3544ea9be) VSC
   + [Shortcuts](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-keyboard-shortcuts-linux.pdf)
   + [Snnipets](https://github.com/jaivema/AvaluacioModul/blob/master/vsc/vsc-snippets.md)
 ---
+
+# ![6843037_efficiency_gear_processing_productivity_progress_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/1209625a-7cdd-4c88-8e72-68980a68cbec) Proyectos
+![openweather_logo_48x48](https://github.com/jaivema/AvaluacioModul/assets/154386849/c7dc38bd-01bb-42d9-a0eb-20fe70ec0992) [OpenWeatherApp](https://github.com/jaivema/OpenWeatherApp)
+<br>
+![randomuser_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/224d9f63-f42e-423d-87a4-646be76e3a2e) [RandomMe](https://github.com/jaivema/random-me)
