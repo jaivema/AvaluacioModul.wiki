@@ -32,6 +32,7 @@
   + [ApiRest con axios](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe01-1_APIRestAxios)
   + [HealtyFoodWeb](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe06-1_healthyfoodwebapp)
   + [Vite Extras - SSR](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/Re_vite-extras-ssr)
+  + [Cognito](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe_authReactCognitoJS)
 
   + ### Traffic lights
     + [Front Interface](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe07_trafficlights/LabRe07-2_traffic-lights-interface)
