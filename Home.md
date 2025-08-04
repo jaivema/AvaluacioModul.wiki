@@ -88,7 +88,6 @@
 
 + [Labs](https://github.com/jaivema/AvaluacioModul/tree/master/Labs)
 + [Chat Demo with Websocket](https://github.com/jaivema/AvaluacioModul/tree/master/Labs/LabRe_chatDemoWebsocket)
-+ [Fork de Simulations](https://github.com/jaivema/simulations)
 ---
 
 # Miscelaneas
