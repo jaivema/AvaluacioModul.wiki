@@ -107,4 +107,4 @@
 
 ![openweather_logo_48x48](https://github.com/jaivema/AvaluacioModul/assets/154386849/c7dc38bd-01bb-42d9-a0eb-20fe70ec0992) [OpenWeatherApp](https://github.com/jaivema/AvaluacioModul/tree/master/Projects/OpenWeatherApp)
 <br>
-![randomuser_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/224d9f63-f42e-423d-87a4-646be76e3a2e) [RandomMe](https://github.com/jaivema/random-me)
+![randomuser_icon](https://github.com/jaivema/AvaluacioModul/assets/154386849/224d9f63-f42e-423d-87a4-646be76e3a2e) [RandomMe](https://github.com/jaivema/AvaluacioModul/tree/master/Projects/random-me)
